@@ -1,6 +1,8 @@
-# Title
-
-Date: `YYYY-MM-DD`
++++
+title = '{{ replace .File.ContentBaseName "-" " " | title }}'
+date = '{{ .Date }}'
+draft = true
++++
 
 ## Context
 

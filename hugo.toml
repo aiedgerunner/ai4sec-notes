@@ -1,0 +1,76 @@
+baseURL = 'https://aiedgerunner.github.io/ai4sec-notes/'
+title = 'AI4Sec Notes'
+theme = 'PaperMod'
+defaultContentLanguage = 'en'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
+ignoreLogs = ['warning-partial-superfluous-prefix']
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ['HTML']
+  page = ['HTML']
+  section = ['HTML']
+
+[permalinks]
+  notes = '/notes/:slug/'
+
+[params]
+  defaultTheme = 'auto'
+  disableSpecial1stPost = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+  mainSections = ['notes']
+
+[languages.en]
+  locale = 'en-US'
+  label = 'English'
+  title = 'AI4Sec Notes'
+  weight = 1
+
+  [languages.en.params]
+    description = 'Interesting observations from practical experiments.'
+
+  [languages.en.params.homeInfoParams]
+    Title = 'AI4Sec Notes'
+    Content = 'Interesting observations from practical experiments.'
+
+  [[languages.en.menu.main]]
+    identifier = 'notes'
+    name = 'Notes'
+    url = 'notes/'
+    weight = 10
+
+  [[languages.en.menu.main]]
+    identifier = 'archives'
+    name = 'Archive'
+    url = 'archives/'
+    weight = 20
+
+[languages.zh]
+  locale = 'zh-CN'
+  label = '中文'
+  title = 'AI4Sec Notes'
+  weight = 2
+
+  [languages.zh.params]
+    description = '来自实战实验的一些有意思观察。'
+
+  [languages.zh.params.homeInfoParams]
+    Title = 'AI4Sec Notes'
+    Content = '来自实战实验的一些有意思观察。'
+
+  [[languages.zh.menu.main]]
+    identifier = 'notes'
+    name = '文章'
+    url = 'notes/'
+    weight = 10
+
+  [[languages.zh.menu.main]]
+    identifier = 'archives'
+    name = '归档'
+    url = 'archives/'
+    weight = 20
